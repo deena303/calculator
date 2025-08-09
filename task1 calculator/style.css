@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #b6d9de;
+    font-family: sans-serif;
+    outline: none;
+}
+.container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.calculator{
+    padding: 15px;
+    background-color: #252424;
+    border-radius: 30px;
+    box-shadow: inset 5px 5px 12px #1a1a1b,
+                inset -5px -5px 12px rgba(0,0,0,.16);
+    display: grid;
+    grid-template-columns: repeat(4,60px);
+}
+input{
+     grid-column: span 4;
+     height: 70px;
+     width: 240px;
+     background-color: #ccd7df;
+     box-shadow: inset -5px -5px 12px #d3d9da,
+                 inset 5px 5px 12px rgba(0,0,0,.16);
+                 border: none;
+                 border-radius: 30px;
+                 color: rgb(70,70,70);
+                 font-size: 40px;
+                 text-align: end;
+                 margin: auto;
+                 margin-top: 40px;
+                 margin-bottom: 40px;
+                 padding: 20px;
+}
+button{
+    height: 40px;
+    width: 40px;
+    background-color: white;
+    box-shadow: inset -5px -5px 12px #7f7f7f,
+                inset 5px 5px 12px rgba(0,0,0,.16);
+    border: none;
+    border-radius: 50px;
+    margin: 8px;
+    font-size: 16px;
+}
+.equal{
+      width: 110px;
+      border-radius: 40px;
+      background-color: #b1b4b6;
+    box-shadow: inset -5px -5px 12px #e8ebee,
+                inset 5px 5px 12px rgba(229, 224, 224, 0.425);
+}
+
+.one{
+    background-color: rgb(237, 147, 36);
+    box-shadow: inset -5px -5px 12px #e3900a,
+                inset 5px 5px 12px rgba(0,0,0,.16);
+
+}
